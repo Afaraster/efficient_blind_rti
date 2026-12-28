@@ -17,4 +17,4 @@ python run.py all --quick
 python run.py all
 ```
 
-The quick run tests a subset of each experiment. The full run can take several hours. To run one study, replace `all` with `synthetic`, `winprop`, `deployment`, `cost` or `sensitivity`. Tables and figures are saved separately in `results/quick/` and `results/full/`. Timings and peak memory depend on the system.
+Use `python run.py all --quick` for a fast end-to-end verification of the build and all experiment pipelines, and `python run.py all` to reproduce the full set of paper tables and figures (which takes several hours on a single thread). Individual studies can be run by replacing `all` with `synthetic`, `winprop`, `deployment`, `cost` or `sensitivity`. Outputs are written separately to `results/quick/` and `results/full/`. Reported runtimes and peak memory usage vary with hardware.
